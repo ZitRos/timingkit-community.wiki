@@ -7,4 +7,4 @@ Currently the service is under the active development. Follow [@TheTimingKit](ht
 Wiki Contents
 -------------
 
-1. [Project Development Roadmap](../TimingKit-Development-Roadmap)
+1. [Project Development Roadmap](https://github.com/ZitRos/timingkit-community/wiki/TimingKit-Development-Roadmap)
