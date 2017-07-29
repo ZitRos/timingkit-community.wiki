@@ -5,9 +5,13 @@ This document describes the current state of service development and the closest
 Development Roadmap
 -------------------
 
-+ [ ] [30%] Enhanced [TimingKit service demo](https://timingkit.tk/demo)
-  + More dashboards
-+ [ ] Unallocated calendar time special calendar
++ [ ] Special calendar for unallocated time analysis
++ [ ] Add Week dimension in addition to Month and Day
 + [ ] Ability to round the relative dates to one day
 + [ ] Ability to sort values in table by columns/rows
 + [ ] Timeline page: a page for viewing and recording time
+
+Development History
+-------------------
+
++ [x] [7/29/2017] Enhanced [TimingKit service demo](https://timingkit.tk/demo), now it has 3 dashboard with 13 widgets in total.
