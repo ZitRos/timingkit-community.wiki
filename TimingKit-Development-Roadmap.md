@@ -15,3 +15,4 @@ Development History
 -------------------
 
 + [x] [7/29/2017] Enhanced [TimingKit service demo](https://timingkit.tk/demo), now it has 3 dashboard with 13 widgets in total.
++ [x] [7/28/2017] Created a Development Roadmap page.
