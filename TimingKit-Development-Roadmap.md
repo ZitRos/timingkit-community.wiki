@@ -7,6 +7,7 @@ Development Roadmap
 
 + [ ] Special calendar for unallocated time analysis
 + [ ] Add Week dimension in addition to Month and Day
++ [ ] Enhance left menu with icons
 + [ ] Ability to round the relative dates to one day
 + [ ] Ability to sort values in table by columns/rows
 + [ ] Timeline page: a page for viewing and recording time
