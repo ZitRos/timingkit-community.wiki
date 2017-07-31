@@ -13,7 +13,7 @@ Development Roadmap
 + [ ] Extend demo Work calendar with labels and add a widget to demonstrate them
 + [ ] Ability to round the relative dates to one day
 + [ ] Ability to sort values in table by columns/rows
-+ [ ] Set up VPN tunnel to allow e-mail to be sent via pdd Yandex service (because its free).
++ [ ] Set up VPN tunnel to allow e-mail to be sent via pdd Yandex service (because its free) OR use Zoho Mail.
 + [ ] Timeline page: a page for viewing and recording time
 
 Development History
