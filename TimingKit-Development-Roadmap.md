@@ -5,17 +5,18 @@ This document describes the current state of service development and the closest
 Development Roadmap
 -------------------
 
-+ [ ] Extend demo Work calendar with labels and add a widget to demonstrate them
-+ [ ] Ability to round the relative dates to one day
-+ [ ] Ability to sort values in table by columns/rows
-+ [ ] Add Week dimension in addition to Month and Day
 + [ ] Add overlapping events configuration options
++ [ ] Extend demo Work calendar with labels and add a widget to demonstrate them
++ [ ] Ability to sort values in table by columns/rows
++ [ ] Ability to format values in table, universal formatting language
++ [ ] Add Week dimension in addition to Month and Day
 + [ ] Timeline page: a page for viewing and recording time
 + [ ] Set up Git pages
 
 Development History
 -------------------
 
++ [x] [8/2/2017] Ability to floor the relative dates to day beginning
 + [x] [8/1/2017] Apply new React Fiber
 + [x] [8/1/2017] Migrate to Zoho Mail.
 + [x] [7/31/2017] Special calendar for unallocated time analysis
