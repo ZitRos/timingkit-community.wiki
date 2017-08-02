@@ -5,18 +5,20 @@ This document describes the current state of service development and the closest
 Development Roadmap
 -------------------
 
-+ [ ] Add overlapping events configuration options
 + [ ] Extend demo Work calendar with labels and add a widget to demonstrate them
++ [ ] Ability to floor relative dates to month (year) beginning
 + [ ] Ability to sort values in table by columns/rows
 + [ ] Ability to format values in table, universal formatting language
 + [ ] Add a Bar Chart widget type
-+ [ ] Add Week dimension in addition to Month and Day
++ [ ] Add Week dimension in addition to Day, Month and Year
++ [ ] Add Weekday dimension in addition to Day, Month and Year
 + [ ] Timeline page: a page for viewing and recording time
 + [ ] Set up Git pages
 
 Development History
 -------------------
 
++ [x] [8/2/2017] Add "overlapping events" option. Prioritize short events.
 + [x] [8/2/2017] Ability to floor the relative dates to day beginning
 + [x] [8/1/2017] Apply new React Fiber
 + [x] [8/1/2017] Migrate to Zoho Mail.
