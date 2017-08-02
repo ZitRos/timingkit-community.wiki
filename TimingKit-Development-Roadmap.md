@@ -9,6 +9,7 @@ Development Roadmap
 + [ ] Extend demo Work calendar with labels and add a widget to demonstrate them
 + [ ] Ability to sort values in table by columns/rows
 + [ ] Ability to format values in table, universal formatting language
++ [ ] Add a Bar Chart widget type
 + [ ] Add Week dimension in addition to Month and Day
 + [ ] Timeline page: a page for viewing and recording time
 + [ ] Set up Git pages
